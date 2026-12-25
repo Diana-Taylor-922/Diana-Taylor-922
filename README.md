@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey folks, I'm Diana-Taylor-922
 
-<!--
-**Diana-Taylor-922/Diana-Taylor-922** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · Python & Flask
 
-Here are some ideas to get you started:
+> Hi all! Making the web a bit faster | TypeScript, React & Node.js | pixel art
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Rust & Linux` · `TypeScript & Node.js` · `Python, Go & Rust` · `Bash` · `JavaScript & Node.js` · `JavaScript & React`
+
+### Off the clock
+
+- ⚡ I own more keyboards than desks.
+
+### These days
+
+- 📍 Around Wellington New Zealand
+- 🔨 Building an open-source library
+
+### A few things about me
+
+- 🌱 Learning Polish and Norwegian
+- 🔭 Currently building a parser for an obscure format
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
